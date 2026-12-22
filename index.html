@@ -263,6 +263,52 @@
         color:#ffffff;
       }
 
+      /* HIREME FEATURED SECTION */
+      .hireme-card{
+        background:rgba(193, 180, 167, 0.75);
+        padding:25px;
+        border-radius:25px;
+        box-shadow:0 6px 15px rgba(0,0,0,0.1);
+        text-align:center;
+        max-width:700px;
+        margin:0 auto;
+        transition:0.4s;
+      }
+
+      .hireme-card:hover{
+        transform:translateY(-5px);
+        box-shadow:0 10px 25px rgba(0,0,0,0.2);
+      }
+
+      .hireme-card img{
+        width:160px;
+        height:160px;
+        object-fit:cover;
+        border-radius:50%;
+        border:4px solid #ffffff;
+        margin-bottom:15px;
+        box-shadow:0 6px 15px rgba(0,0,0,0.2);
+      }
+
+      .hireme-btn{
+        display:inline-block;
+        margin-top:15px;
+        background:rgba(178, 163, 147, 0.9);
+        color:#ffffff;
+        text-decoration:none;
+        font-weight:600;
+        padding:10px 22px;
+        border-radius:15px;
+        box-shadow:0 6px 15px rgba(0,0,0,0.1);
+        transition:0.3s;
+      }
+
+      .hireme-btn:hover{
+        color:#c48f5a;
+        background:#ffffff;
+        transform:scale(1.05);
+      }
+
       /* RESOURCES */
       .resources ul{
         list-style:none;
@@ -400,240 +446,3 @@
         transition: transform 0.5s ease;
       }
 
-      /* 4. Text Captions */
-      .caption {
-        padding: 15px;
-        text-align: center;
-        font-family: sans-serif;
-        font-size: 14px;
-        color: #5a554d;
-        font-weight: bold;
-      }
-
-      /* 5. Hover Effects */
-      .gallery-item:hover {
-        transform: translateY(-5px); /* Card lifts up slightly */
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-      }
-
-      .gallery-item:hover img {
-        transform: scale(1.05); /* Image subtle zoom inside the card */
-      }
-
-    </style>
-  </head>
-
-  <body>
-
-    <!-- NAVIGATION -->
-    <nav>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#resources">Resources</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <p class="divider">● ○ ● ○ ⋆ ˚｡⋆୨♡୧⋆ ˚｡⋆  ⋆ ˚｡⋆୨♡୧⋆ ˚｡⋆○ ● ○ ●</p>
-      <h1>𝚆𝚎𝚕𝚌𝚘𝚖𝚎 𝚃𝚘 𝙼𝚢 𝚂𝚎𝚗𝚒𝚘𝚛 𝚈𝚎𝚊𝚛 𝙿𝚘𝚛𝚝𝚏𝚘𝚕𝚒𝚘!</h1>
-      <img src="myself.png" alt="Portfolio Logo">
-      <p class="divider">● ○ ● ○ ⋆ ˚｡⋆୨♡୧⋆ ˚｡⋆  ⋆ ˚｡⋆୨♡୧⋆ ˚｡⋆○ ● ○ ●</p>
-    </section>
-
-
-    <!-- ABOUT -->
-    <section id="about">
-      <h2>About Me</h2>
-      <div class="about-content">
-        <p>
-          My name is <strong>Stephanie Veliz</strong>, I am in my last year of Thomas A. Edison CTE High School, I am looking forward to spending my last year having fun in Web & App design. It has been a long journey of developing new skills in <strong> HTML, CSS, Javascript & Figma!</strong> 
-          <strong> My Soft Skills: </strong> Communication, Emotional Intelligence, Critical Thinking, Collaboration, Teamwork, Adaptability. 
-          <strong>My Hard Skills:</strong> Computer Programming, Foreign Language Fluency, Graphic Design </section>
-        
-        
-      <!-- The Gallery Container -->
-      <div class="gallery-container">
-       <!-- #1 -->
-        <div class="gallery-item">
-          <img src="stinkygoobert.png" alt="Beautiful Landscape">
-          <div class="caption">This is my cat his name is Milan, he is 4 years old!</div>
-        </div>
-       <!-- #2-->
-        <div class="gallery-item">
-          <img src="bridge.png" alt="Ocean Waves">
-          <div class="caption">I took this on my brand new camera.</div>
-        </div>
-        
-        <!--#3 -->
-        <div class="gallery-item">
-          <img src="painting.png" alt="Mountain Peak">
-          <div class="caption">I went to the Metropolitan Museum of Art, European sculptor & Decorative Arts. </div>
-        </div>
-        
-        <!--#4 -->
-        <div class="gallery-item">
-          <img src="milan.png" alt="Forest Path">
-          <div class="caption">This is Milan as a baby only 12 months.</div>
-        </div>
-
-        <!--#5 -->
-        <div class="gallery-item">
-          <img src="versaille.png" alt="City Skyline">
-          <div class="caption">European sculptor & Decorative Arts, French hall a copy of the palace of versailles.</div>
-        </div>
-        
-       <!--#6 -->        
-        <div class="gallery-item">
-          <img src="lake.png" alt="Desert Dunes">
-          <div class="caption">During the summer i went to a lake located in PA. </div>
-        </div>
-        
-       <!--#7 -->
-        <div class="gallery-item">
-          <img src="bench.png" alt="Desert Dunes">
-          <div class="caption">The Metropolitan Museum of Art, Section Asian Art.</div>
-        </div>
-        
-        <!--#8 -->
-        <div class="gallery-item">
-          <img src="gallerywalk.png" alt="Desert Dunes">
-          <div class="caption">The Met Museum Gallery, of France's Louvre museum.</div>
-        </div>
-
-      </div>
-
-
-    <!-- PROJECTS -->
-    <section id="projects">
-      <h2>My CFU Project's:</h2>
-
-      <div class="project-grid">
-
-        <!-- ALL YOUR CFUs ARE KEPT EXACTLY -->
-
-        <!-- CFU 1 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_YeQYr9I6BS_0.py" target="_blank">CFU 1</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_YeQYr9I6BS_0.py" target="_blank">
-            <img src="python1.png" alt="CFU 1">
-          </a>
-          <p>This is the first CFU assignment where i began to explored how Python works.</p>
-        </div>
-
-        <!-- CFU 2 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_YeQYr9I6BS_1.py" target="_blank">CFU 2</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_YeQYr9I6BS_1.py" target="_blank">
-            <img src="python2.png" alt="CFU 2">
-          </a>
-          <p>I got to create a ASCII art cat with using python, this was a pretty easy assignment!</p>
-        </div>
-
-        <!-- CFU 3 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_uU2rSNclPM_0.py" target="_blank">CFU 3</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_uU2rSNclPM_0.py" target="_blank">
-            <img src="python3.png" alt="CFU 3">
-          </a>
-          <p>This project helped me practice coding and problem-solving skills.</p>
-        </div>
-
-        <!-- CFU 4 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_BzSefXgZob_0.py" target="_blank">CFU 4</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_BzSefXgZob_0.py" target="_blank">
-            <img src="python4.png" alt="CFU 4">
-          </a>
-          <p>I learned more advanced coding techniques during this project.</p>
-        </div>
-
-        <!-- CFU 5 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_hxyXGFJ8re_0.py" target="_blank">CFU 5</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_hxyXGFJ8re_0.py" target="_blank">
-            <img src="python5.png" alt="CFU 5">
-          </a>
-          <p>This project improved my understanding of Python and creativity</p>
-        </div>
-
-        <!-- CFU 6 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_1nAsQ6rhl3_0.py" target="_blank">CFU 6</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_1nAsQ6rhl3_0.py" target="_blank">
-            <img src="python6.png" alt="CFU 6">
-          </a>
-          <p>I continued developing my coding confidence and design skills.</p>
-        </div>
-
-        <!-- CFU 7 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_JuLPb1pVSj_1.py" target="_blank">CFU 7</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_JuLPb1pVSj_1.py" target="_blank">
-            <img src="python7.png" alt="CFU 7">
-          </a>
-          <p>This project allowed me to experiment with new coding ideas.</p>
-        </div>
-
-        <!-- CFU 8 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_hzuATtGf4S_0.py" target="_blank">CFU 8</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_hzuATtGf4S_0.py" target="_blank">
-            <img src="python8.png" alt="CFU 8">
-          </a>
-          <p>I learned how to use problem-solving and creativity during this assignment</p>
-        </div>
-
-        <!-- CFU 9 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_jC9yTeX8Ek_0.py" target="_blank">CFU 9</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_jC9yTeX8Ek_0.py" target="_blank">
-            <img src="python9.png" alt="CFU 9">
-          </a>
-          <p>This project strengthened my coding and debugging skills.</p>
-        </div>
-
-        <!-- CFU 10 -->
-        <div class="project">
-          <h3><a href="https://py3.codeskulptor.org/#user311_5lc8fm9hZ4_1.py" target="_blank">CFU 10</a></h3>
-          <a href="https://py3.codeskulptor.org/#user311_5lc8fm9hZ4_1.py" target="_blank">
-            <img src="python10.png" alt="CFU 10">
-          </a>
-          <p>This was one of the projects i found very confusing and both intriguing it was pretty silly.</p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- RESOURCES -->
-    <section class="resources" id="resources">
-      <h2>Resources:</h2>
-      <ul>
-        <li><a href="https://www.w3schools.com" target="_blank">W3Schools</a></li>
-        <li><a href="https://py3.codeskulptor.org/" target="_blank">CodeSkulptor</a></li>
-        <li><a href="https://github.com/" target="_blank">GitHub</a></li>
-        <li><a href="https://code.org/" target="_blank">Code.org</a></li>
-      </ul>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-      <h2>Contacts:</h2><
-      <ul>
-      <p>Email: <strong>STephaniev164@nycstudents.net</strong></p>
-      <p>Number: <strong>(646) 730-8664 </strong></p> 
-      <p>Personal Email: <strong> Stephanieveliz32@gmail.com</strong><p>
-      <p> School: <strong>Thomas A. Edison CTE High School</strong></p>
-      </ul>
-    </section>
-
-  <!-- FOOTER -->
-  <footer>
-    © Stephanie Veliz | Senior Year Portfolio 2026-2027
-  </footer>
-
-  </body>
-</html>
